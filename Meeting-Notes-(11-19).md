@@ -47,24 +47,23 @@ Overall - To leverage existing resources such as UCS to create a platform for sc
 
 
 ### App - Key technical capabilities:
+#### Front end:
+1. Ask user for address information, store locally (#1)
+1. Access APIs, grab JSON, LOCAL STORE API output, display it
+1. Anonymous send user info back to server to be stored in SQL
+1. Ping server and ask for JSONs which have information of each issue
 
-### Front end:
-Ask user for address information, store locally (#1)
-Access APIs, grab JSON, LOCAL STORE API output, display it
-Anonymous send user info back to server to be stored in SQL
-Ping server and ask for JSONs which have information of each issue
-Back end:  
-Python / Bottle
-All of the JSON files
-Index of them
-Code--sends JSONs, retrieves information, puts into the SQL database
-SQL database for user info
-Additional:  
-Utility to interface with Facebook
-Scheduling assistant:  when you should call
+#### Back end:  
+1. Python / Bottle
+1. All of the JSON files
+1. Index of them
+1. Code--sends JSONs, retrieves information, puts into the SQL database
+1. SQL database for user info
 
+#### Additional:  
+1. Utility to interface with Facebook
+1. Scheduling assistant:  when you should call
 
-Profile:  Keep track of which issues you v’e called about and when
+#### Profile:  Keep track of which issues you v’e called about and when
 
-
-Info blurb, part of APP:  Who can call, why you should call. 
+#### Info blurb, part of APP:  Who can call, why you should call. 
