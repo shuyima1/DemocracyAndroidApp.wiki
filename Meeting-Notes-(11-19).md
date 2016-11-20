@@ -33,6 +33,7 @@ Overall - To leverage existing resources such as UCS to create a platform for sc
 #### Technical 
 1. A platform that outputs contact details of a rep at a local level for an individual
 1. A platform that is able to see a standard script for the issue we want to contact our rep
+
 #### Usage 
 1. Being able to create more awareness / motivate people to call their reps
 1. Being able to have X (>4) number of people call their reps
