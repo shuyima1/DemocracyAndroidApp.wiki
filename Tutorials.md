@@ -8,3 +8,7 @@
 * [API beginner intro] (https://cloudrail.com/api-tutorial-for-beginners/)
 * [ Govtrack API documentation ](https://www.govtrack.us/developers/api)
 * [Java tutorial list] (https://docs.oracle.com/javase/tutorial/)
+
+
+####Suggestions from Kristine:
+* [Android developer subreddit with recommended resources page] (https://www.reddit.com/r/androiddev/wiki/index)
