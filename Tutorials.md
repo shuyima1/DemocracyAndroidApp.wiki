@@ -1,1 +1,10 @@
-These are the tutorials we want to get through!
+## These are the tutorials we want to get through!
+
+####Suggestions from Shuyi:
+* [Android Developer Kit](https://developer.android.com/training/basics/firstapp/index.html)
+* [Pyramid Framework Basics] (https://trypyramid.com/)
+* [List of Pyramid tutorials] (http://docs.pylonsproject.org/projects/pyramid_tutorials/en/latest/)
+* [JSON tutorial] (http://www.w3schools.com/js/js_json_intro.asp)
+* [API beginner intro] (https://cloudrail.com/api-tutorial-for-beginners/)
+* [ Govtrack API documentation ](https://www.govtrack.us/developers/api)
+* [Java tutorial list] (https://docs.oracle.com/javase/tutorial/)
