@@ -13,3 +13,10 @@
 ####Suggestions from Kristine:
 * [Android developer subreddit with recommended resources page] (https://www.reddit.com/r/androiddev/wiki/index)
 * [Free Udacity course by Google] (https://www.udacity.com/course/developing-android-apps--ud853)
+
+####Suggestions by Sam:
+* [Django (instead of Pyramid)](https://docs.djangoproject.com/en/1.10/intro/)
+* [Android developer](https://www.tutorialspoint.com/android/)
+* [Congress API](https://sunlightlabs.github.io/congress/)
+
+
