@@ -12,3 +12,4 @@
 
 ####Suggestions from Kristine:
 * [Android developer subreddit with recommended resources page] (https://www.reddit.com/r/androiddev/wiki/index)
+* [Free Udacity course by Google] (https://www.udacity.com/course/developing-android-apps--ud853)
