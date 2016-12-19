@@ -22,15 +22,22 @@ seen this before, ask Shuyi or Sam.
 
 **Critical tutorial list**
 
-Rather than a check mark, can leave a note about where we're at.   
+Rather than a check mark, can indicate partial progress by whatever marking seems intuitive.   
 
 |To Do Item:                       | Kristine      | Shuyi | Sam  |
 | -------------                    |:-------------:| -----:|-----:|
 | [Android Developer Kit](https://developer.android.com/training/basics/firstapp/index.html)     
-|               |       |      |
-| Hello, world! Django 1.9.4       |               |       |      |
-| Hello, world! Python 2.7         |               |       |      |
+                                   |               |       |      |
+| [Django (instead of Pyramid)](https://docs.djangoproject.com/en/1.10/intro/)      
+                                   |               |       |      |
+| [JSON tutorial] (http://www.w3schools.com/js/js_json_intro.asp)      
+                                   |               |       |      |
+| [API beginner intro] (https://cloudrail.com/api-tutorial-for-beginners/)     
+                                   |               |       |      |
 
+**Open question**
+
+Do we want to interact with APIs at the front end or the back end?  What is an appropriate interface tutorial?
 
 
 ********************************
