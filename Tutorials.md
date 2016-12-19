@@ -4,9 +4,9 @@
 
 |To Do Item:                  | Kristine      | Shuyi | Sam  |
 | -------------               |:-------------:| -----:|-----:|
-| Download Android Studio     |               |       |      |
-| Download Django 1.9.4       |               |       |      |
-| Download Python 2.7         |               |       |      |
+| Download Android Studio     |               |       | Done     |
+| Download Django 1.9.4       |               |       |          |
+| Download Python 2.7         |               |       |  Done    |
 
 **The Hello, World! List**
 
@@ -15,9 +15,9 @@ seen this before, ask Shuyi or Sam.
 
 |To Do Item:                       | Kristine      | Shuyi | Sam  |
 | -------------                    |:-------------:| -----:|-----:|
-| Hello, world! Android Studio     |               |       |      |
-| Hello, world! Django 1.9.4       |               |       |      |
-| Hello, world! Python 2.7         |               |       |      |
+| Hello, world! Android Studio     |               |       | Done     |
+| Hello, world! Django 1.9.4       |               |       |          |
+| Hello, world! Python 2.7         |               |       |  Done    |
 
 
 **Critical tutorial list**
@@ -27,7 +27,7 @@ Rather than a check mark, can indicate partial progress by whatever marking seem
 |To Do Item:                       | Kristine      | Shuyi | Sam  |
 | -------------                    |:-------------:| -----:|-----:|
 | [Android Developer Kit](https://developer.android.com/training/basics/firstapp/index.html)     
-                                   |               |       |      |
+                                   |               |       | 25%  |
 | [Django (instead of Pyramid)](https://docs.djangoproject.com/en/1.10/intro/)      
                                    |               |       |      |
 | [JSON tutorial] (http://www.w3schools.com/js/js_json_intro.asp)      
