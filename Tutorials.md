@@ -5,6 +5,16 @@
 | Download Android Studio     |               |       |      |
 | Download Django 1.9.4       |               |       |      |
 | Download Python 2.7         |               |       |      |
+
+
+This is literally no more than, "I have gotten the archetypal `Hello, World!' program working.'  Kristine, if you haven't
+seen this before, ask Shuyi or Sam.   
+| -------------                    |:-------------:| -----:|-----:|
+| Hello, world! Android Studio     |               |       |      |
+| Hello, world! Django 1.9.4       |               |       |      |
+| Hello, world! Python 2.7         |               |       |      |
+
+| -------------               |:-------------:| -----:|-----:|
 | Download Android Studio     |               |       |      |
 | Download Django 1.9.4       |               |       |      |
 | Download Python 2.7         |               |       |      |
