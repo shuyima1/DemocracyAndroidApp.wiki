@@ -9,6 +9,8 @@
 
 This is literally no more than, "I have gotten the archetypal `Hello, World!' program working.'  Kristine, if you haven't
 seen this before, ask Shuyi or Sam.   
+
+|To Do Item:                       | Kristine      | Shuyi | Sam  |
 | -------------                    |:-------------:| -----:|-----:|
 | Hello, world! Android Studio     |               |       |      |
 | Hello, world! Django 1.9.4       |               |       |      |
