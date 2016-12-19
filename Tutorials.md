@@ -1,10 +1,13 @@
 ## These are the tutorials we want to get through!
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|To Do Item:                  | Kristine      | Shuyi | Sam  |
+| -------------               |:-------------:| -----:|-----:|
+| Download Android Studio     |               |       |      |
+| Download Django 1.9.4       |               |       |      |
+| Download Python 2.7         |               |       |      |
+
+
+
 
 ********************************
 
