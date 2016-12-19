@@ -19,10 +19,18 @@ seen this before, ask Shuyi or Sam.
 | Hello, world! Django 1.9.4       |               |       |      |
 | Hello, world! Python 2.7         |               |       |      |
 
-| -------------               |:-------------:| -----:|-----:|
-| Download Android Studio     |               |       |      |
-| Download Django 1.9.4       |               |       |      |
-| Download Python 2.7         |               |       |      |
+
+**Critical tutorial list**
+
+Rather than a check mark, can leave a note about where we're at.   
+
+|To Do Item:                       | Kristine      | Shuyi | Sam  |
+| -------------                    |:-------------:| -----:|-----:|
+| [Android Developer Kit](https://developer.android.com/training/basics/firstapp/index.html)     
+|               |       |      |
+| Hello, world! Django 1.9.4       |               |       |      |
+| Hello, world! Python 2.7         |               |       |      |
+
 
 
 ********************************
