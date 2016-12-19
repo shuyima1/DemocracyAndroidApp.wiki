@@ -5,7 +5,6 @@
 | Download Android Studio     |               |       |      |
 | Download Django 1.9.4       |               |       |      |
 | Download Python 2.7         |               |       |      |
------------------------
 | Download Android Studio     |               |       |      |
 | Download Django 1.9.4       |               |       |      |
 | Download Python 2.7         |               |       |      |
