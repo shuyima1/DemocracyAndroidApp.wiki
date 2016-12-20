@@ -4,9 +4,9 @@
 
 |To Do Item:                  | Kristine      | Shuyi | Sam  |
 | -------------               |:-------------:| -----:|-----:|
-| Download Android Studio     |               |       | Done     |
-| Download Django 1.9.4       |               |       |          |
-| Download Python 2.7         |               |       |  Done    |
+| Download Android Studio     | Done          |       | Done     |
+| Download Django 1.9.4       | Done (1.10.4) |       |          |
+| Download Python 2.7         | Done          |       |  Done    |
 
 **The Hello, World! List**
 
