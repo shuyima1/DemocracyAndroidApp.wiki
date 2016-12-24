@@ -16,8 +16,8 @@ seen this before, ask Shuyi or Sam.
 |To Do Item:                       | Kristine      | Shuyi | Sam  |
 | -------------                    |:-------------:| -----:|-----:|
 | Hello, world! Android Studio     |               |       | Done     |
-| Hello, world! Django 1.9.4       |               |       |          |
-| Hello, world! Python 2.7         |               |       |  Done    |
+| Hello, world! Django 1.9.4       |Done (1st tut) |       |          |
+| Hello, world! Python 2.7         |Done           |       |  Done    |
 
 
 **Critical tutorial list**
@@ -29,7 +29,7 @@ Rather than a check mark, can indicate partial progress by whatever marking seem
 | [Android Developer Kit](https://developer.android.com/training/basics/firstapp/index.html)     
                                    |               |       | 25%  |
 | [Django (instead of Pyramid)](https://docs.djangoproject.com/en/1.10/intro/)      
-                                   |               |       |      |
+                                   | 10%           |       |      |
 | [JSON tutorial] (http://www.w3schools.com/js/js_json_intro.asp)      
                                    |               |       |      |
 | [API beginner intro] (https://cloudrail.com/api-tutorial-for-beginners/)     
